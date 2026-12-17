@@ -96,3 +96,15 @@ flutter test
 - `PopScope` не реагував у тесті, доки текстове поле не встигло перебудувати екран (стан `canPop` залежить від тексту). У тестах після `enterText` додала `pump()`.
 - Кнопка «Оформити» не заблокована навмисно, інакше не було б чого перенаправляти при порожньому кошику.
 - Збірка `flutter build apk --debug` на ПК, де я працювала, впала ще на запуску Gradle (`Unrecognized option: --enable-native-access=ALL-UNNAMED`, тобто стара Java в середовищі). Це не помилка в коді, але APK я не збирала.
+
+## Скріншоти
+
+Знімки зі збірки для web у вузькому вікні. Екран входу видно тому, що оформлення без входу перенаправляє на `/login`.
+
+- [Список ресторанів](docs/screenshots/01-restaurants.png)
+- [Меню ресторану](docs/screenshots/02-menu.png)
+- [Сторінка страви](docs/screenshots/03-dish.png)
+- [Кошик з вибраною адресою](docs/screenshots/04-cart-address.png)
+- [Вхід, куди кидає guard перед оформленням](docs/screenshots/05-login.png)
+- [Оформлення замовлення](docs/screenshots/06-checkout.png)
+- [Список замовлень після підтвердження](docs/screenshots/07-orders.png)
