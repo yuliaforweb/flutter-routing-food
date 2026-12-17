@@ -6,9 +6,11 @@ import '../models/models.dart';
 /// Стан застосунку: вхід, кошик, адреса, замовлення.
 /// Він же refreshListenable для роутера: змінився вхід чи кошик - redirect перевіряється заново.
 class AppModel extends ChangeNotifier {
-  AppModel({bool loggedIn = false}) : _loggedIn = loggedIn;
+  AppModel({bool loggedIn = false}) {
+    _loggedIn = loggedIn;
+  }
 
-  bool _loggedIn;
+  bool _loggedIn = false;
   final Map<String, int> _cart = {}; // dishId -> кількість
   Address? _address;
   final List<Order> _orders = [
