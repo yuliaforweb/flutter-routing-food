@@ -52,7 +52,7 @@ GoRouter buildRouter(AppModel model, {String initialLocation = '/restaurants'}) 
       GoRoute(
         path: '/login',
         parentNavigatorKey: rootNavigatorKey,
-        builder: (context, state) => const LoginScreen(),
+        builder: (context, state) => LoginScreen(from: state.uri.queryParameters['from']),
       ),
       GoRoute(
         path: '/checkout',
